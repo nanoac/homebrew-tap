@@ -1,9 +1,9 @@
 class MicRouter < Formula
-  desc "Automatic macOS microphone router CLI for Xiaomi Bluetooth Remote 2 Pro (SayAll)"
+  desc "Automatic macOS microphone router for Xiaomi Bluetooth Remote 2 Pro (SayAll) & keyboard Fn (CLI)"
   homepage "https://github.com/nanoac/mic-router"
-  url "https://github.com/nanoac/mic-router/releases/download/v1.3.0/mic-router-cli-arm64.zip"
-  version "1.3.0"
-  sha256 "f163e43d0d42d230a48242de78771c8db0786aeec0b87531c5030820efaf9950"
+  url "https://github.com/nanoac/mic-router/releases/download/v2.0.0/mic-router-cli-arm64.zip"
+  version "2.0.0"
+  sha256 "ded722d8126e390f55544028e53256c9323a39ae2d0792116de2fb335b5495ba"
   license "MIT"
 
   livecheck do
@@ -28,9 +28,10 @@ class MicRouter < Formula
 
   def caveats
     <<~EOS
-      Grant Input Monitoring permission to:
+      If mic-router requires macOS Input Monitoring / Accessibility permissions,
+      grant access to:
         #{opt_bin}/mic-router
-      in System Settings → Privacy & Security → Input Monitoring.
+      in System Settings → Privacy & Security.
     EOS
   end
 
